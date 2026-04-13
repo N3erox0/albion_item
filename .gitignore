@@ -1,0 +1,14 @@
+# 运行脚本生成的输出目录（图片体积大，不提交）
+albion_items/images/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
